@@ -1,0 +1,27 @@
+<?php
+return [
+   'list' => 'Liste des utilisateurs',
+   'create' => 'Créer un utilisateur',
+   'edit' => 'Modifier un utilisateur',
+   'show' => 'Afficher un utilisateur',
+   'delete' => 'Supprimer un utilisateur',
+   'user' => 'Utilisateur',
+   'email' => 'Email',
+   'password' => 'Mot de passe',
+   'actions' => 'Actions',
+   'created' => 'Utilisateur créé avec succès.',
+   'updated' => 'Utilisateur mis à jour avec succès.',
+   'deleted' => 'Utilisateur supprimé avec succès.',
+   'confirm_delete' => 'Êtes-vous sûr de vouloir supprimer cet utilisateur ?',
+   'no_records' => 'Aucun utilisateur trouvé.',
+   'roles' => 'Rôles',
+   'permissions' => 'Permissions',
+   'management' => 'Gérer les utilisateurs',
+   'create_user' => 'Créer un utilisateur',
+   'invite_user' => 'Inviter un utilisateur',
+   'name' => 'Nom',
+   'suspend' => 'Suspendre un utilisateur',
+   'list_users' => 'Liste des utilisateurs',
+   'change_password' => 'Changer le mot de passe',
+   'status' => 'Statut'
+];
